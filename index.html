@@ -135,7 +135,7 @@ section { padding: 88px 0; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
 
 .kit {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;
   background: #ffffffb5; padding: 18px; border-radius: 32px;
   border: 1px solid var(--line); box-shadow: var(--shadow);
   position: relative;
@@ -153,6 +153,7 @@ section { padding: 88px 0; }
 .kit-tile:hover { transform: translateY(-5px) rotate(-1deg); }
 .kit-tile span { font-size: 13px; font-weight: 700; color: var(--green); }
 .kit-tile .product-visual { height: 130px; }
+.kit-tile { min-width: 0; padding: 10px 8px; }
 
 /* ---------- CIFRES ---------- */
 .stats { padding: 0; margin-top: -42px; position: relative; z-index: 2; }
@@ -337,6 +338,7 @@ section { padding: 88px 0; }
 
 /* ---------- RESPONSIVE ---------- */
 @media (max-width: 900px) {
+  .kit { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   section { padding: 64px 0; }
   .hero .wrap, .pack .wrap, .product-row { grid-template-columns: 1fr; gap: 40px; }
   .product-row:nth-child(even) .product-visual { order: 0; }
@@ -445,10 +447,6 @@ html { scroll-padding-top: 104px; }
             <span>Estoig</span>
           </div>
           <div class="kit-tile">
-            <div class="product-visual"><div class="notebook">♻</div></div>
-            <span>Llibreta</span>
-          </div>
-          <div class="kit-tile">
             <div class="product-visual"><div class="agenda">AGENDA<br>GREENKIT</div></div>
             <span>Agenda</span>
           </div>
@@ -460,7 +458,7 @@ html { scroll-padding-top: 104px; }
     <section class="stats">
       <div class="wrap">
         <div class="stats-grid">
-          <div class="stat"><strong>4</strong><span>productes al pack</span></div>
+          <div class="stat"><strong>3</strong><span>productes al pack</span></div>
           <div class="stat"><strong id="primaryCount">—</strong><span>escoles primàries andorranes</span></div>
           <div class="stat"><strong>3</strong><span>àmbits d'ampliació: ESO, FP i universitat</span></div>
           <div class="stat"><strong>1</strong><span>planeta per cuidar 🌍</span></div>
@@ -474,7 +472,7 @@ html { scroll-padding-top: 104px; }
         <div class="section-head center">
           <span class="kicker">La idea</span>
           <h2 class="section-title">Els grans canvis neixen de petites accions... Comencem?</h2>
-          <p class="section-intro">Un cicle senzill perquè el reciclatge entri a les aules.</p>
+          <p class="section-intro">Un cicle senzill perquè la reutilització entri a les aules.</p>
         </div>
 
         <div class="steps">
@@ -516,7 +514,6 @@ html { scroll-padding-top: 104px; }
           <ul class="pack-list">
             <li><b>✓</b> Regle escolar</li>
             <li><b>✓</b> Estoig</li>
-            <li><b>✓</b> Llibreta</li>
             <li><b>✓</b> Agenda</li>
           </ul>
 
@@ -535,11 +532,6 @@ html { scroll-padding-top: 104px; }
             <p>Pràctic per guardar el material escolar.</p>
           </div>
           <div class="card">
-            <div class="product-visual"><div class="notebook">♻</div></div>
-            <h3>Llibreta</h3>
-            <p>Amb una imatge natural i sostenible.</p>
-          </div>
-          <div class="card">
             <div class="product-visual"><div class="agenda">AGENDA<br>GREENKIT</div></div>
             <h3>Agenda</h3>
             <p>Per organitzar tasques i curs escolar.</p>
@@ -556,7 +548,7 @@ html { scroll-padding-top: 104px; }
           <h2 class="section-title">Els nostres productes</h2>
           <p class="section-intro">
             Descobreix els elements que formen el pack escolar GREENKIT.
-            Les imatges són maquetes visuals orientatives.
+            Presentem els tres productes del pack GREENKIT.
           </p>
         </div>
 
@@ -588,20 +580,6 @@ html { scroll-padding-top: 104px; }
           </div>
         </article>
 
-        <article class="product-row" id="llibreta">
-          <div class="product-visual"><div class="notebook">♻</div></div>
-          <div>
-            <span class="tag">Pack GREENKIT</span>
-            <h2>Llibreta</h2>
-            <p>Llibreta amb una imatge natural i sostenible.</p>
-            <ul class="features">
-              <li>Imatge natural a la coberta</li>
-              <li>Pensada per a l'ús diari a classe</li>
-              <li>Disseny GREENKIT</li>
-            </ul>
-          </div>
-        </article>
-
         <article class="product-row" id="agenda">
           <div class="product-visual"><div class="agenda">AGENDA<br>GREENKIT</div></div>
           <div>
@@ -616,7 +594,7 @@ html { scroll-padding-top: 104px; }
           </div>
         </article>
 
-        <p class="disclaimer">Les imatges són maquetes visuals orientatives, no fotografies reals dels productes.</p>
+        <p class="disclaimer">Les imatges són representacions orientatives dels productes.</p>
       </div>
     </section>
 
